@@ -1,0 +1,22 @@
+GRAU BRASIL EXTREME 3D — primeira versão jogável
+
+COMO ABRIR
+1. Extraia o arquivo ZIP.
+2. Abra index.html em um navegador com internet.
+3. O jogo carrega Three.js pelo CDN, então precisa de conexão.
+4. No Android, use Chrome. Se o navegador bloquear módulos locais, hospede a pasta em um servidor estático (por exemplo, GitHub Pages ou Netlify) e abra o endereço HTTPS.
+
+CONTROLES
+- Celular: botões na tela.
+- Computador: W / seta para cima acelera; S / seta para baixo freia; A/D ou setas viram; Espaço empina; C troca câmera.
+- Botão CÂMERA alterna terceira e primeira pessoa.
+- GARAGEM abre a tela de pintura.
+
+LIMITAÇÕES HONESTAS DESTA PRIMEIRA VERSÃO
+- É um protótipo 3D jogável com moto procedural, bairro procedural, aceleração, direção, inclinação visual, empinada e câmeras.
+- Ainda não contém modelos GLB profissionais, personagem humano rigado, sons gravados de motores, multiplayer ou física veicular validada.
+- A moto e a cidade são geradas por geometria procedural; não são modelos comerciais de qualidade Projeto Grau 2.
+- A pilotagem é uma simulação inicial arcade, não uma simulação física completa de motocicleta.
+
+PRÓXIMA ETAPA
+Substituir a moto procedural por um modelo GLB licenciado e integrar física com rodas/suspensão, depois adicionar personagem animado e expandir a cidade.
